@@ -6,14 +6,14 @@
 > - For more informations about GitHub please visit the official GitHub Documentation (https://docs.github.com/en).
 
 
-## 1. Fork the repository
+## Fork the repository
 A `fork` is basically a *special* clone of the repository: when you create a `fork`, a new repository is created in *your* GitHub account, which is linked to the main one. You have now full control of this repository (your are the admin), but you can still see if changes are made in the main repo and in case sync this changes with your version (see below). Most importantly, you can change the code yourself without interfering with other people work. To fork a repository follow the instruction:
 1. Got to the the repository, which you want to `fork` (here: `02_CMM_Usermat` from the `kfmResearch-NumericsTeam`)
 2. Click on `Fork` on the top right - and it's done.
 
 Changes in the main (or Master) will be automatically included in your forked one.
 
-## 2. Clone the (forked) repository in VSC
+## Clone the (forked) repository in VSC
 1. Create a folder on your computer where you want to save your cloned respository (e.g. in C:\code).
 2. Open the `terminal` in VSC, type `cd C:\code` and press `Enter`.
 3. Type `git clone https://github.com/WeberMarius/CMM_Usermat.git` (here we clone the CMM_Usermat repository - You will find the .git link in the (cloned!) repository 
@@ -25,7 +25,7 @@ However, at some point you might want to merge your code into the main or cloned
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/Pull%20request%20to%20your%20cloned%20repository.jpg">](https://github.com/kfmResearch-NumericsTeam/03_Coding_Induction/blob/main/01_Git/00_Figures/Pull%20request%20to%20your%20cloned%20repository.jpg)
 
 
-## 4. Working with commands
+## Working with commands
 All the stuff mention above you can do with the VSC GUI or by using `git` commands 
 We collect some important commands, which you will run all the time to keep track of your local repository and sinc it with the remote 
 
