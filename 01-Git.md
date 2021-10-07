@@ -19,7 +19,7 @@ Changes in the main (or Master) will be automatically included in your forked on
 3. Type `git clone https://github.com/WeberMarius/CMM_Usermat.git` (here we clone the CMM_Usermat repository - You will find the .git link in the (cloned!) repository 
 4. Now you can open the Foler in `C:\code` and work on it in VSC.
 
-## 3. Pull requests from VSC 
+## Pull requests from VSC 
 However, at some point you might want to merge your code into the main or cloned repository. This is done creating a so called `pull request`You can chose between merge only to your cloned repo or to merge it with the main repository. If the latter is used, you are asking the main developer to review your code and merge it into the main repository. 
 
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/Pull%20request%20to%20your%20cloned%20repository.jpg">](https://github.com/kfmResearch-NumericsTeam/03_Coding_Induction/blob/main/01_Git/00_Figures/Pull%20request%20to%20your%20cloned%20repository.jpg)
