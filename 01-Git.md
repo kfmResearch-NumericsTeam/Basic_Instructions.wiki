@@ -1,4 +1,4 @@
-# Getting started with `git`
+## Getting started with `git`
 
 > **NOTE**: 
 > - Make sure that you have `git` on your machine. You can check it by open cmd and type `git`+`Enter`. If `git` is on your machine you will see all basic information about your current `git` version. If not please install `git` from <https://git-scm.com/download/win>.
