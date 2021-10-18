@@ -1,3 +1,62 @@
+# How to set up a figure in Rhino
+
+e.g. for papers.
+
+## Initialize with presets (WIP)
+
+### Units
+
+Go into `File` > `Properties`  
+In the Options for the `Units`: Choose `Millimeters` and a `Display precision` of 1. (not mandatory)  
+In the Options for the `Grid`: Chose a `Grid line count` of 1000 and `Minor grid lines` ever 10 mm. (not mandatory)  
+
+### Other things that can be changed here (provide presets, WIP)
+
+* Annotation styles
+* Default Linetypes and Hatches
+* Automatically load Rhino Scripts when starting
+
+## Create bounding box on invisible layer
+
+In the right panel, switch to the tab `Layer`.  
+Select `Layer 05` and rename it to `Box/Drafting` (alternatively create a new layer).  
+Click into the column `Print width`, scroll down completely and select `No print` instead of `Default`.  
+Make the new layer the current layer by clicking in the second column (a tick mark should appear and the layer name will be bold).  
+
+In the left panel, choose `Rectangle: Corner to Corner` or type `Rectangle` in the Command line.  
+Type `0,0` then press Enter to select the origin as the first point of the rectangle.  
+Type the width of the figure in mm, then press Enter  
+Type the height of the figure in mm, then press Enter  
+
+## Hatches
+
+Type `Hatch`in the command line and choose bounding curves. Place the command in a new Layer with transparency (if required).
+
+## Formulas
+
+wip
+
+## Create a layout
+
+At the bottom, choose the tab `+`, the choose `New Layout...`  
+Give it the name of the figure, choose Adobe PDF of similar as Printer.  
+Enter the Width and Height of the figure in mm.
+
+Create a new layer `Layout` and activate it (tick mark).  
+Click the symbol `Add Detail View`.  
+Click the two corners of the page (snapping turned on), or add the correct values in the command line.  
+Double click into the detail view. In the right panel, go into the tab `Properties`. Under the Heading `Scale`, click `Edit...`, then type 1, press Enter, type 1 and press Enter again (this sets the scale to 1:1).  
+If necessary, drag the figure into the right position using the right mouse button. Be careful not to drag with the left button, you might accidentally change the drawing.  
+Double click outside the detail view, so that the drawing cannot be edited any more.  
+
+## Print
+
+Use Rhino batch print UserObject.
+
+
+
+
+
 # Tipps and tricks
 
 ## Change view to only one 2-D window (for pure 2-D drawing)
@@ -82,3 +141,20 @@ Type `ortho` in the command line to constrain any lines to horizontal and vertic
 Create a header (as you normally would)  
 Select the header. In the Tab `Properties` on the right, under `More properties`, choose `Spline` as Curve type. 
 If necessary, the spline can be edited, by moving the defining points with the Gumball.
+
+# Usefule Commands / Tools
+
+## The Basics
+
+`Move`
+`Rotate`
+`Copy`  
+`ArrayLinear`: multiple copies along a line, all at the same distance
+`ExtrudeCrv` e.g. for 3 D bars  
+`ortho`: toggles between contraining to the x/y axis and free placement
+
+
+## Other useful commands
+
+`PrintDisplay`  
+`GumballRelocate`
