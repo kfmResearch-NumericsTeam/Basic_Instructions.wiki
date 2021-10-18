@@ -22,15 +22,16 @@ Changes in the main (or Master) will be automatically included in your forked on
 ## Pull requests from VSC 
 However, at some point you might want to merge your code into the main or cloned repository. This is done creating a so called `pull request` You can chose between merge only to your cloned repo or to merge it with the main repository. If the latter is used, you are asking the main developer to review your code and merge it into the main repository. 
 
-01. Click on `Source Control` and `stage changes` (+ Button).
+01. Click on `Source Control` and `stage changes` (+ Button).<br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png)
 
-02. Click on `create Pull request`
+02. Click on `create Pull request`.<br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/2.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/2.png)
 
-03. Choose e.g. pull request to the main developer, leave a comment, click `creat` and provide a message. The Pull request is now done.
+03. Choose e.g. pull request to the main developer, leave a comment, click `creat` and provide a message. The Pull request is now done.<br> <br>
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/3.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/3.png)
 
 04. _only for main developers_: To merge the Pull request to the main code, got to Github Pull Request, Check the Pull request and lick on `merge Pull request`. 
-
-[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png)
 
 
 ## Working with commands
