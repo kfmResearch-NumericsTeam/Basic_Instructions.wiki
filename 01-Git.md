@@ -20,9 +20,17 @@ Changes in the main (or Master) will be automatically included in your forked on
 4. Now you can open the Foler in `C:\code` and work on it in VSC.
 
 ## Pull requests from VSC 
-However, at some point you might want to merge your code into the main or cloned repository. This is done creating a so called `pull request`You can chose between merge only to your cloned repo or to merge it with the main repository. If the latter is used, you are asking the main developer to review your code and merge it into the main repository. 
+However, at some point you might want to merge your code into the main or cloned repository. This is done creating a so called `pull request` You can chose between merge only to your cloned repo or to merge it with the main repository. If the latter is used, you are asking the main developer to review your code and merge it into the main repository. 
 
-[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/Pull%20request%20to%20your%20cloned%20repository.jpg">](https://github.com/kfmResearch-NumericsTeam/03_Coding_Induction/blob/main/01_Git/00_Figures/Pull%20request%20to%20your%20cloned%20repository.jpg)
+01. Click on `Source Control` and `stage changes` (+ Button).
+
+02. Click on `create Pull request`
+
+03. Choose e.g. pull request to the main developer, leave a comment, click `creat` and provide a message. The Pull request is now done.
+
+04. _only for main developers_: To merge the Pull request to the main code, got to Github Pull Request, Check the Pull request and lick on `merge Pull request`. 
+
+[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png)
 
 
 ## Working with commands
