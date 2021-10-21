@@ -146,8 +146,8 @@ If necessary, the spline can be edited, by moving the defining points with the G
 
 ## The Basics
 
-`Move`
-`Rotate`
+`Move`  
+`Rotate`  
 `Copy`  
 `ArrayLinear`: multiple copies along a line, all at the same distance
 `ExtrudeCrv` e.g. for 3 D bars  
