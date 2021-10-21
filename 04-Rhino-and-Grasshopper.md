@@ -146,15 +146,16 @@ If necessary, the spline can be edited, by moving the defining points with the G
 
 ## The Basics
 
-`Move`
-`Rotate`
+`Move`  
+`Rotate`  
 `Copy`  
-`ArrayLinear`: multiple copies along a line, all at the same distance
+`ArrayLinear`: multiple copies along a line, all at the same distance  
 `ExtrudeCrv` e.g. for 3 D bars  
-`ortho`: toggles between contraining to the x/y axis and free placement
+`ortho`: toggles between contraining to the x/y axis and free placement  
 
 
 ## Other useful commands
 
 `PrintDisplay`  
+
 `GumballRelocate`
