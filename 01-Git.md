@@ -54,6 +54,8 @@ The wiki is not forked automatically when you fork/clone the repo as described a
 
 07. Submit a ticket to the developers issue tracker requesting me to review the changes and merge them in . Please be sure to inlcude a link to your repo and describe what you've changed.
 
+> **NOTE**:
+> If you have full manage access to the developes repo you can directly push your changes on your or on the developers remote repo. Make first sure that you have both repos (yours and developers) on remote. For that use `git add remote NAME https://github.com/kfmResearch-NumericsTeam/Basic_Instructions.wiki.git` (use `git remote -v` to list the current remote repos). With `git push https://github.com/kfmResearch-NumericsTeam/Basic_Instructions.wiki.git` or `git push https://github.com/WeberMarius/Basic_Instructions.wiki.git` you can sycn your changes.
 
 ## Working with commands
 All the stuff mention above you can do with the VSC GUI or by using `git` commands 
