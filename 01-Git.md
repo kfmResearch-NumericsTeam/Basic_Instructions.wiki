@@ -22,9 +22,9 @@ Changes in the main (or Master) will be automatically included in your forked on
 > **NOTE**: With the same proceedere a wiki from a repository can be cloned.
 
 ## Pull requests from VSC 
-However, at some point you might want to merge your code into the main or cloned repository. This is done creating a so called `pull request` You can chose between merge only to your cloned repo or to merge it with the main repository. If the latter is used, you are asking the main developer to review your code and merge it into the main repository. 
+However, at some point you might want to merge your code into the main developer repository. This is done creating a so called `pull request` (you are asking the main developer to review your code and merge it into the main repository.) 
 
-01. Click on `Source Control`. `stage changes` with the + Button and commit with the checkmark <br> <br>
+01. Open the Repository with your files you changed. Click on `Source Control`. `stage changes` with the + Button and commit with the checkmark <br> <br>
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png)
 
 02. Click on `create Pull request`.<br> <br>
