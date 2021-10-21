@@ -33,9 +33,6 @@ However, at some point you might want to merge your code into the main or cloned
 03. Choose e.g. pull request to the main developer, leave a comment, click `creat` and provide a message. The Pull request is now done.<br> <br>
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/3.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/3.png)
 
-04. _only for main developers_: To merge the Pull request to the main code, got to Github Pull Request, Check the Pull request and lick on `merge Pull request`. <br> <br>
-[<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/4.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/4.png)
-
 ## Working with commands
 All the stuff mention above you can do with the VSC GUI or by using `git` commands 
 We collect some important commands, which you will run all the time to keep track of your local repository and sinc it with the remote 
