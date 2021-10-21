@@ -37,6 +37,23 @@ However, at some point you might want to merge your code into the main developer
 > **NOTE**: 
 > You can follow the same procedure as described above for pull your changes from your local repo to your remote repo. An other option is to use the Sync button which occur when you commit the changes in step 1. 
 
+## Working with Wiki
+The wiki is not forked automatically when you fork/clone the repo as described above. So your fork will have empty wiki. 
+
+01. Clone the wiki directly from kfmResearch-NumericsTeam on your local repo using VSC with `git clone https://github.com/kfmResearch-NumericsTeam/Basic_Instructions.wiki.git`
+
+02. Create a new empy wikipage in our remote github account.
+
+03. Go back to VSC and use `git remote add fork` https://github.com/WeberMarius/Basic_Instructions.wiki.git
+
+04. Git push -f fork master
+
+05. Delete your XXX.wiki on your local machine (C:\code)
+
+06. Navigate to C:\code in VSC and use `git clone https://github.com/WeberMarius/Basic_Instructions.wiki.git`. Now you can make changes on your local machine and Push it to your one github repor (not to the developers!).
+
+07. Submit a ticket to the developers issue tracker requesting me to review the changes and merge them in . Please be sure to inlcude a link to your repo and describe what you've changed.
+
 
 ## Working with commands
 All the stuff mention above you can do with the VSC GUI or by using `git` commands 
