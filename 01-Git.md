@@ -22,7 +22,7 @@ Changes in the main (or Master) will be automatically included in your forked on
 > **NOTE**: With the same proceedere a wiki from a repository can be cloned.
 
 ## Pull requests from VSC 
-However, at some point you might want to merge your code into the main developer repository. This is done creating a so called `pull request` (you are asking the main developer to review your code and merge it into the main repository.) 
+However, at some point you might want to merge your code into the main developer repository. This is done creating a so called `pull request` (you are asking the main developer to review your code and merge it into the main repository.
 
 01. Open the Repository with your files you changed. Click on `Source Control`. `stage changes` with the + Button and commit with the checkmark <br> <br>
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/1.png)
@@ -32,6 +32,11 @@ However, at some point you might want to merge your code into the main developer
 
 03. Choose e.g. pull request to the main developer, leave a comment, click `creat` and provide a message. The Pull request is now done.<br> <br>
 [<img src="https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/3.png">](https://github.com/kfmResearch-NumericsTeam/auxiliary/blob/main/Figures/Basic%20instructions/3.png)
+
+
+> **NOTE**: 
+> You can follow the same procedure as described above for pull your changes from your local repo to your remote repo. An other option is to use the Sync button which occur when you commit the changes in step 1. 
+
 
 ## Working with commands
 All the stuff mention above you can do with the VSC GUI or by using `git` commands 
