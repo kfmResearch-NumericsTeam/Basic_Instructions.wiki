@@ -91,5 +91,9 @@ On the website there are plenty of videos that explain the software and git conc
 
 In vscode git is already integrated, but we suggest to enhance the basic functionalities with the `gitgraph` extension <https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph>
 
+Connection with github:
+git config --global user.email "E-mail"
+git config --global user.name "your Name"
+
 [<img src="https://github.com/mhutchie/vscode-git-graph/raw/master/resources/demo.gif">](git_graph)
 
